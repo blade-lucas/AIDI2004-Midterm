@@ -1,6 +1,7 @@
 class checkStockLevel:
-  def __init__(self, name):
-    self.name = name
+  def __init__(self, stock):
+    self.stock = stock
 
-  def greet(self):
-    print("Hello, my name is " + self.name)
+class alertLowStock:
+  def __init__(self, alert):
+    self.alert = alert
